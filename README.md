@@ -13,15 +13,16 @@ I build practical technology for the real world — home automation, self-hosted
 
 ## Featured projects
 
-### [Homecoming](https://github.com/surya-alluri/Homecoming) · [Website](https://surya-alluri.github.io/Homecoming/)
+### [Homecoming](https://github.com/surya-alluri/Homecoming) · [Website](https://surya-alluri.github.io/Homecoming/) · [Watch](https://www.youtube.com/watch?v=Hju4p2XZQ-4)
 
 Privacy-first presence detection built for Home Assistant: instant home-arrival detection by MAC address. No phone app, no GPS, no cloud, no telemetry — data stays home. Effectively no CPU. Vibe-coded with Muse, dual-licensed MIT OR Apache-2.0.
 
-### [PrintBridge](https://github.com/surya-alluri/printbridge) · [Website](https://surya-alluri.github.io/printbridge/)
+### [PrintBridge](https://github.com/surya-alluri/printbridge) · [Website](https://surya-alluri.github.io/printbridge/) · [Watch](https://www.youtube.com/watch?v=CfDDheEjVys)
 
 Print PDFs and photos to Wi-Fi printers from Linux, straight from a device's browser. No ads, no cloud, no uploads to anyone else's server — files stay on your own network and are never stored. Graphical setup, page-by-page preview, and support for printers that modern devices cannot talk to directly.
 
 ## Connect
 
+- YouTube: [Local Lab](https://www.youtube.com/@LocalLabHQ) — local-first, open source, tech
 - Instagram: [@alluri.surya](https://www.instagram.com/alluri.surya/)
 - Email: suryaalluri852@gmail.com
